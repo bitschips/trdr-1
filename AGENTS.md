@@ -1,6 +1,6 @@
 # AGENTS.md — Normas y procedimientos de TRDR · 1.º ESO
 
-> **Versión de estas normas:** 1.1.0  
+> **Versión de estas normas:** 1.2.0  
 > **Última actualización:** 03/12/2026  
 > **Estado:** Documento vivo.
 
@@ -67,7 +67,7 @@ trdr-1/
 - Al inicio del Markdown: título, estado, volver al índice, Materiales del tema (HTML, PPTX, PDF y recursos complementarios comprobados), objetivos.
 - Usar siempre el encabezado H1 `# Tema N. Título del tema` (sin ceros iniciales ni separador de punto medio). Tras Materiales del tema incluir `## Objetivos de aprendizaje`, con objetivos concretos y adecuados al nivel. Materiales y Objetivos no se numeran.
 - Numerar consecutivamente todos los apartados posteriores a Objetivos mediante `## 1. Título`, `## 2. Título`, etc., incluidos actividades, retos, repaso y glosario cuando existan; usar `### 2.1. Título` para subapartados si procede. El bloque administrativo Control de versiones queda separado y sin numerar, como en digitaliza4. Aplicar también a los temas existentes al revisarlos.
-- Desarrollar apartados numerados, definiciones, ejemplos, imágenes, repaso y glosario breve. Antes del repaso, incluir Actividades propuestas con enlace al índice de actividades, no en Materiales del tema.
+- Desarrollar apartados numerados, definiciones, ejemplos, imágenes, repaso y glosario breve. Antes del repaso, incluir Actividades propuestas con el índice completo de títulos y enlaces directos a cada archivo de actividad, no un enlace único al índice ni enlaces en Materiales del tema.
 - Al final, control de versiones: versión semántica, fecha DD/MM/AAAA (Europe/Madrid) y estado. PATCH para correcciones, MINOR para ampliaciones, MAJOR para reorganizaciones.
 - En HTML propio, enlaces externos en nueva pestaña con target="_blank" rel="noopener noreferrer"; GitHub Markdown no garantiza este comportamiento.
 
@@ -108,7 +108,7 @@ Para nuevos temas crear REVISION-tema-NN.md y compartir su enlace. No crear tema
 
 ## 8. Actividades y vídeos
 
-Actividades independientes con índice actividades/README.md y archivos actividad-NN-titulo.md: objetivo, duración orientativa, materiales, pasos concretos, entrega y criterios de logro. Diseñar retos cortos, seguros y realizables en aula. No regenerar presentaciones por editar únicamente actividades. Las actividades de seguridad digital deben usar situaciones ficticias, sin pedir datos personales reales ni experimentar en cuentas ajenas.
+Actividades independientes con índice actividades/README.md y archivos actividad-NN-titulo.md. Mostrar también la lista numerada completa de enlaces directos en el apartado Actividades propuestas del Markdown principal (rutas relativas actividades/actividad-NN-titulo.md). Mantener ambas listas sincronizadas al crear, renombrar o retirar actividades. No duplicar los enunciados en el tema ni obligar al alumnado a abrir un índice intermedio. Excluir esta lista de enlaces de la huella y contenido de las presentaciones; editarla no implica cambiar la versión didáctica ni regenerar HTML, PPTX o PDF. Cada actividad incluye objetivo, duración orientativa, materiales, pasos concretos, entrega y criterios de logro. Diseñar retos cortos, seguros y realizables en aula. No regenerar presentaciones por editar únicamente actividades. Las actividades de seguridad digital deben usar situaciones ficticias, sin pedir datos personales reales ni experimentar en cuentas ajenas.
 
 En videos/README.md guardar ideas con guion independiente, objetivo, escenas, narración, duración y estado. Shorts verticales 9:16 cuando se soliciten, con texto legible y una idea por clip. No afirmar que un guion es un vídeo producido.
 
@@ -127,3 +127,4 @@ En videos/README.md guardar ideas con guion independiente, objetivo, escenas, na
 |---|---|---|
 | 1.0.0 | 03/12/2026 | Normas iniciales adaptadas de digitaliza4, con PDF originales como referencia visual, estilo ilustrado moderno para 1.º ESO, conservación del PDF y flujo de migración y sincronización. |
 | 1.1.0 | 03/12/2026 | Unificar encabezados Tema N. Título, objetivos de aprendizaje y numeración consecutiva de apartados. |
+| 1.2.0 | 03/12/2026 | Índice visible de actividades con enlaces directos en cada tema, sincronizado con el índice independiente y sin regenerar presentaciones por cambios de enlaces. |
