@@ -48,4 +48,7 @@ No para todas las actividades. Es posible dibujar, escribir, jugar a muchos vide
 
 ## 8. Actividades propuestas
 
-**[Abrir el índice de actividades del tema](actividades/README.md)**
+1. [Dispositivos digitales de nuestro entorno](actividades/actividad-01-dispositivos-entrada-salida.md)
+2. [¿Qué sistemas operativos hay en mi casa?](actividades/actividad-02-sistemas-operativos-en-casa.md)
+3. [Descubre los componentes de una placa base](actividades/actividad-03-placa-base.md)
+4. [Viaje a los ordenadores de los años 80](actividades/actividad-04-ordenadores-de-los-80.md)
