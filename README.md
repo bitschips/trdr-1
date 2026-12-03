@@ -1,4 +1,4 @@
-# TRDR · 1.º de ESO — Materiales de clase
+# TRDR 1 Materiales de clase
 
 **Taller de Relaciones Digitales Responsables · Comunitat Valenciana**
 
