@@ -1,6 +1,6 @@
 # AGENTS.md — Normas y procedimientos de TRDR · 1.º ESO
 
-> **Versión de estas normas:** 1.0.0  
+> **Versión de estas normas:** 1.1.0  
 > **Última actualización:** 03/12/2026  
 > **Estado:** Documento vivo.
 
@@ -65,6 +65,8 @@ trdr-1/
 - No reorganizar ni eliminar los originales por el mero hecho de editar estas normas. Mantener el tema 2 como ampliación de programación, tal como señala el README actual.
 - Usar un único índice general en README.md, con bloques cuando se definan y títulos de temas enlazados a su Markdown oficial. No inventar un currículo de 18 temas ni copiar el de 4.º ESO.
 - Al inicio del Markdown: título, estado, volver al índice, Materiales del tema (HTML, PPTX, PDF y recursos complementarios comprobados), objetivos.
+- Usar siempre el encabezado H1 `# Tema N. Título del tema` (sin ceros iniciales ni separador de punto medio). Tras Materiales del tema incluir `## Objetivos de aprendizaje`, con objetivos concretos y adecuados al nivel. Materiales y Objetivos no se numeran.
+- Numerar consecutivamente todos los apartados posteriores a Objetivos mediante `## 1. Título`, `## 2. Título`, etc., incluidos actividades, retos, repaso y glosario cuando existan; usar `### 2.1. Título` para subapartados si procede. El bloque administrativo Control de versiones queda separado y sin numerar, como en digitaliza4. Aplicar también a los temas existentes al revisarlos.
 - Desarrollar apartados numerados, definiciones, ejemplos, imágenes, repaso y glosario breve. Antes del repaso, incluir Actividades propuestas con enlace al índice de actividades, no en Materiales del tema.
 - Al final, control de versiones: versión semántica, fecha DD/MM/AAAA (Europe/Madrid) y estado. PATCH para correcciones, MINOR para ampliaciones, MAJOR para reorganizaciones.
 - En HTML propio, enlaces externos en nueva pestaña con target="_blank" rel="noopener noreferrer"; GitHub Markdown no garantiza este comportamiento.
@@ -124,3 +126,4 @@ En videos/README.md guardar ideas con guion independiente, objetivo, escenas, na
 | Versión | Fecha | Cambio |
 |---|---|---|
 | 1.0.0 | 03/12/2026 | Normas iniciales adaptadas de digitaliza4, con PDF originales como referencia visual, estilo ilustrado moderno para 1.º ESO, conservación del PDF y flujo de migración y sincronización. |
+| 1.1.0 | 03/12/2026 | Unificar encabezados Tema N. Título, objetivos de aprendizaje y numeración consecutiva de apartados. |
