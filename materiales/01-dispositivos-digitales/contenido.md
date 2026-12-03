@@ -2,6 +2,11 @@
 
 [Volver al índice](../../README.md)
 
+## Materiales del tema
+
+- [Presentación PDF — abrir](Dispositivos_Digitales_1ESO.pdf)
+- [Presentación PPTX — descargar](Dispositivos_Digitales_1ESO.pptx)
+
 ## ¿Qué es un dispositivo digital?
 Una máquina electrónica que recibe, procesa y utiliza datos siguiendo instrucciones. Por ejemplo: ordenador, tableta, teléfono inteligente o consola.
 
