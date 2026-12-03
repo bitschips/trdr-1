@@ -46,10 +46,6 @@ Software que gestiona el hardware y permite utilizar aplicaciones. Ejemplos: Win
 ## 7. ¿Necesitan Internet?
 No para todas las actividades. Es posible dibujar, escribir, jugar a muchos videojuegos y programar sin conexión. En cambio, las videollamadas y los mensajes por Internet requieren conectividad.
 
-## 8. Actividades
-1. Identifica cuatro dispositivos del aula o de tu casa y explica para qué sirven.
-2. ¿Qué dispositivo elegirías para escribir una redacción larga? ¿Por qué?
-3. Clasifica teclado, micrófono, monitor y altavoz como entrada o salida.
-4. Describe tres dispositivos e indica su nombre, función, entrada y salida.
+## 8. Actividades propuestas
 
-**Fuentes para investigar:** webs de Lenovo, Apple, Samsung, Google, Sony PlayStation, Nintendo, Raspberry Pi y BBC micro:bit.
+**[Abrir el índice de actividades del tema](actividades/README.md)**
