@@ -2,6 +2,11 @@
 
 [Volver al índice](../../README.md)
 
+## Materiales del tema
+
+- [Presentación PDF — abrir](Del_Cerebro_Al_Codigo_1ESO.pdf)
+- [Presentación PPTX — descargar](Del_Cerebro_Al_Codigo_1ESO.pptx)
+
 ## ¿Qué es programar?
 Dar instrucciones claras y ordenadas a un dispositivo para realizar una tarea.
 
